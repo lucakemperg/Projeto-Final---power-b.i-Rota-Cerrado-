@@ -1,3 +1,3 @@
 # Projeto-Final---power-b.i-Rota-Cerrado-
 
-[![tela](vorcaro1.png)](https://www.brasildefato.com.br/wp-content/uploads/2026/10/londres4-af0d22d0-scaled.webp)
+[![tela](visao.png)](https://app.powerbi.com/links/RejhDwacNP?ctid=659ce2b8-0714-4198-8c38-dc9b60aabb57&pbi_source=linkShare)
